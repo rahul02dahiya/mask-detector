@@ -1,0 +1,8 @@
+# Dependencies required to train the face mask detector model
+-r requirements.txt
+
+scikit-learn>=1.0.0
+matplotlib>=3.5.0
+scipy>=1.7.0
+pillow>=9.0.0
+jupyter>=1.0.0

@@ -1,0 +1,5 @@
+# Dependencies required to run the pre-trained face mask detector (inference only)
+tensorflow>=2.10.0
+opencv-python>=4.5.0,<5.0.0
+imutils>=0.5.3
+numpy>=1.21.0
